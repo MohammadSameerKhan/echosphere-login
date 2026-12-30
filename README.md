@@ -18,7 +18,7 @@ The app serves a login page with email/password fields and a "Login with Google"
 - express-session for session handling
 
 ## Note
-This repo is shared as a **reference implementation** of the login/authentication flow rather than a live, runnable demo — the associated Google OAuth client credentials have been retired. To run this yourself, you'd need to create your own OAuth client in Google Cloud Console and supply your own client ID/secret as environment variables.
+This repo is shared as a **reference implementation** of the login/authentication flow rather than a live, runnable demo — the associated Google OAuth client credentials have been retired. To run this yourself, you'd need to create your own OAuth client in Google Cloud Console and supply your own `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` and `SESSION_SECRET` as environment variables.
 
 ## Skills Demonstrated
 - OAuth 2.0 authentication flow implementation

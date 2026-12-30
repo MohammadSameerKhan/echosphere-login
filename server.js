@@ -8,12 +8,12 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 
-const GOOGLE_CLIENT_ID = '724759123545-hgl49r2hor0suniqn57rg6v80jejvdq.apps.googleusercontent.com';
-const GOOGLE_CLIENT_SECRET = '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';
+const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID;
+const GOOGLE_CLIENT_SECRET = process.env.GOOGLE_CLIENT_SECRET;
 
 // Session middleware
 app.use(session({
-  secret: 'echosphere_secret',
+  secret: process.env.SESSION_SECRET,
   resave: false,
   saveUninitialized: true
 }));
